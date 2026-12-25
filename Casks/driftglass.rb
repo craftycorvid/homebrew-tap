@@ -1,6 +1,6 @@
 cask "driftglass" do
-  version "1.0.0-1"
-  sha256 "1f906371c2b55c2e457342de38efa912fdb588c1bf93bdbfb67dd8bddcff0b4a"
+  version "1.0.1-2"
+  sha256 "a4e4a2a4f2f459a513df1c2a6eb14fbc7192cf9abe9b2c4d1d49b890c59c43a4"
 
   url "https://github.com/craftycorvid/Driftglass/releases/download/#{version}/Driftglass.zip"
   name "Driftglass"
@@ -10,11 +10,6 @@ cask "driftglass" do
   depends_on macos: :sonoma
 
   app "Driftglass.app"
-
-  # The app isn't notarized, so Gatekeeper would refuse to open it
-  postflight_steps do
-    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Driftglass.app"]
-  end
 
   zap trash: "~/Library/Containers/boo.corvid.driftglass"
 end
