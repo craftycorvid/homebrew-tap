@@ -1,6 +1,6 @@
 cask "driftglass" do
-  version "1.0.1-2"
-  sha256 "a4e4a2a4f2f459a513df1c2a6eb14fbc7192cf9abe9b2c4d1d49b890c59c43a4"
+  version "1.1.0-3"
+  sha256 "5ffa33614ec5f619da0d735b9e9b69639550390c62d358c550a4a9494dc8ff6c"
 
   url "https://github.com/craftycorvid/Driftglass/releases/download/#{version}/Driftglass.zip"
   name "Driftglass"
