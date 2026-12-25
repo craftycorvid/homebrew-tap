@@ -11,7 +11,3 @@ Homebrew adds the tap with the first install. To get updates with a plain `brew 
 ```sh
 brew trust craftycorvid/tap
 ```
-
-## Not notarized
-
-The app isn't notarized by Apple. The cask removes the quarantine attribute after installing, so macOS opens the app without asking.
