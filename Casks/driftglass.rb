@@ -1,8 +1,8 @@
 cask "driftglass" do
-  version "1.4.2-9"
-  sha256 "6e99e30d19d9fbb29743201047032c9c4c402154842366fdca2bca8840871391"
+  version "1.4.3-10"
+  sha256 "8e6a52d1e688cccd8b7a2a838460bd1a2c6cb3d512018eb24699b15dd263716d"
 
-  url "https://github.com/craftycorvid/Driftglass/releases/download/#{version}/Driftglass.zip"
+  url "https://github.com/craftycorvid/Driftglass/releases/download/#{version}/Driftglass.dmg"
   name "Driftglass"
   desc "Tidal client with a Liquid Glass interface and offline playback"
   homepage "https://github.com/craftycorvid/Driftglass"
